@@ -1,0 +1,15 @@
+check,value
+rows_in_original_file,1206
+unique_applications_after_deduplication,1200
+duplicate_rows_removed,6
+missing_source,15
+missing_reply_days_treated_as_no_reply_recorded,234
+shortlisted_or_hired_with_0_or_1_steps,21
+hired_with_0_or_1_steps,5
+distinct_raw_work_mode_labels,6
+work_mode_label__remote,509
+work_mode_label__hybrid,374
+work_mode_label__on_site,308
+work_mode_label__On-site,4
+work_mode_label__Hybrid,3
+work_mode_label__Remote,2

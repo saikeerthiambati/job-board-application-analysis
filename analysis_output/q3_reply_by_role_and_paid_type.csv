@@ -1,0 +1,13 @@
+role_category,paid_type,applications,never_replied,median_days_to_reply,never_replied_pct
+Data,Paid,133,9,3.0,6.7669172932330826
+Data,Unpaid,86,24,6.0,27.906976744186046
+Design,Paid,91,12,3.0,13.186813186813186
+Design,Unpaid,58,10,7.0,17.24137931034483
+Finance,Paid,64,9,2.0,14.0625
+Finance,Unpaid,39,15,6.5,38.46153846153846
+Marketing,Paid,126,16,3.0,12.698412698412698
+Marketing,Unpaid,83,26,6.0,31.325301204819276
+Operations,Paid,84,13,3.0,15.476190476190476
+Operations,Unpaid,55,18,6.0,32.72727272727273
+Software,Paid,236,37,3.0,15.677966101694915
+Software,Unpaid,145,45,7.0,31.03448275862069
